@@ -16,6 +16,7 @@ import photoImg from "../assets/photo.png";
 // services
 import service1Img from "../assets/service1.jpeg";
 import service2Img from "../assets/service2.png";
+import service3Img from "../assets/icon.png";
 
 // security
 import securityImg from "../assets/security.png";
@@ -36,7 +37,7 @@ const presidentImg = photoImg;
 // GALLERY (g1 - g11 all reused images)
 // =======================
 
-const g1 = hero1Img;
+const g1 = service3Img;
 const g2 = hero2Img;
 const g3 = aboutImg;
 const g4 = service1Img;
@@ -46,7 +47,7 @@ const g7 = photoImg;
 const g8 = hero1Img;
 const g9 = hero2Img;
 const g10 = service1Img;
-const g11 = service2Img;
+const g11 = service3Img;
 
 function Gallery() {
   const [selectedImage, setSelectedImage] = useState(null);

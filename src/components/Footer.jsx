@@ -387,6 +387,11 @@ function Footer() {
                                 <i className="bi bi-heart-fill text-warning"></i> Built with solidarity — 
                                 <span className="fw-semibold ms-1">Giraneza Family</span>
                             </p>
+                            {/* Added Developed by KUBANA Kevin */}
+                            <p className="mb-0 small text-white-50 mt-2">
+                                <i className="bi bi-code-slash me-1 text-warning"></i> Developed by 
+                                <span className="fw-semibold ms-1" style={{ color: '#fbbf24' }}>KUBANA Kevin</span>
+                            </p>
                         </div>
                     </div>
                 </div>
